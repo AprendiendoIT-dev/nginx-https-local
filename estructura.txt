@@ -1,0 +1,9 @@
+nginx-https-local/
+├── .gitignore
+├── docker-compose.yml
+├── html/
+│   └── index.html
+├── nginx/
+│   ├── http.conf
+│   └── https.conf
+└── certs/          # Se genera con OpenSSL
